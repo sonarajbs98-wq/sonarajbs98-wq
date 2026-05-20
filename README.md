@@ -1,16 +1,23 @@
-## Hi there 👋
+## Hi there 👋 I'm Sonaraj
 
-<!--
-**sonarajbs98-wq/sonarajbs98-wq** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Welcome to my GitHub profile!
 
-Here are some ideas to get you started:
+### 👨‍💻 About Me
+- 🔭 I’m currently working on improving my software development skills
+- 🌱 I’m currently learning full-stack development and core computer science fundamentals
+- 👯 I’m open to collaborating on open-source and real-world projects
+- 💡 I enjoy solving problems and building useful applications
+- 📫 How to reach me: [your email or LinkedIn here]
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Skills & Tools
+- Programming: (e.g., Java, Python, JavaScript)
+- Web Development: (HTML, CSS, React, Node.js)
+- Tools: Git, GitHub, VS Code
+
+### 📌 Goals
+- Build strong full-stack development skills
+- Contribute to open-source projects
+- Create impactful real-world applications
+
+### ⚡ Fun Fact
+I enjoy learning new technologies and turning ideas into working projects.
